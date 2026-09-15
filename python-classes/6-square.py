@@ -86,6 +86,6 @@ class Square:
         for _ in range(self.__position[1]):
             print()
 
-        # Print spaces for the X-coordinate (position[0]) followed by the square
+        # Print spaces for X-coordinate then print the square
         for _ in range(self.__size):
             print(" " * self.__position[0] + "#" * self.__size)
